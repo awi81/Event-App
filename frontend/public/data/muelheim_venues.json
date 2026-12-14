@@ -1,5 +1,14 @@
 {
  "entries": {
+  "/veranstaltungen/1001_nacht_oder_die_macht_des_erzaehlens": {
+   "venue_name": "Theater an der Ruhr",
+   "address_text": "Akazienallee 61, 45478 Mülheim an der Ruhr",
+   "postal": "45478",
+   "lat": null,
+   "lon": null,
+   "image_url": "https://img.culturebase.org/f/a/d/a/c/ec_fadacf5e4124d658b50aa75994edc1cd_t0.jpeg",
+   "fetched": "2026-12-14"
+  },
   "/veranstaltungen/alte_liebe": {
    "venue_name": "Rio Filmtheater",
    "address_text": "Synagogenplatz 3, 45468 Mülheim an der Ruhr",
