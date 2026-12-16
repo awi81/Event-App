@@ -261,6 +261,15 @@
    "image_url": "https://img.culturebase.org/a/2/a/7/a/pic_1754371979_a2a7a93470f964b10a22710140df3c70_t0.png",
    "fetched": "2026-10-22"
   },
+  "/veranstaltungen/lieblingsmenschen": {
+   "venue_name": "Rio Filmtheater",
+   "address_text": "Synagogenplatz 3, 45468 Mülheim an der Ruhr",
+   "postal": "45468",
+   "lat": null,
+   "lon": null,
+   "image_url": "https://img.culturebase.org/0/e/4/d/d/pic_1794907134_0e4dd620f1316f5993bbceef6125fa7a_t0.jpeg",
+   "fetched": "2026-12-17"
+  },
   "/veranstaltungen/machbarschaften_-_der_nachbarschaftstreff_im_ringlokschuppen_ruhr": {
    "venue_name": "Ringlokschuppen Ruhr",
    "address_text": "Am Schloß Broich 38, 45479 Mülheim an der Ruhr",
@@ -287,6 +296,15 @@
    "lon": null,
    "image_url": "https://img.culturebase.org/6/a/b/8/5/pic_1790766853_6ab85933ce914f37b6a2c779355f5245_t0.jpeg",
    "fetched": "2026-10-21"
+  },
+  "/veranstaltungen/nur_getraeumt": {
+   "venue_name": "Rio Filmtheater",
+   "address_text": "Synagogenplatz 3, 45468 Mülheim an der Ruhr",
+   "postal": "45468",
+   "lat": null,
+   "lon": null,
+   "image_url": "https://img.culturebase.org/1/8/a/a/e/pic_1797325867_18aaec6ac9cbfada3a2ff20878d88e8a_t0.jpeg",
+   "fetched": "2026-12-17"
   },
   "/veranstaltungen/plaedoyer_fuer_die_unglueckliche_liebe": {
    "venue_name": "Volxbühne – Ensemble der Generationen am Theater an der Ruhr",
