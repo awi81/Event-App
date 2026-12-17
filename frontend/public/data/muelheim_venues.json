@@ -234,6 +234,15 @@
    "image_url": "https://img.culturebase.org/1/8/8/5/4/pic_1754425827_188544aa424e09b73868206d2fb9e1f0_t0.jpeg",
    "fetched": "2026-11-05"
   },
+  "/veranstaltungen/leben_des_galilei": {
+   "venue_name": "Theater an der Ruhr",
+   "address_text": "Akazienallee 61, 45478 Mülheim an der Ruhr",
+   "postal": "45478",
+   "lat": null,
+   "lon": null,
+   "image_url": "https://img.culturebase.org/6/9/1/5/f/ec_6915f1c9de93f40c788e5d21a9867dfa_t0.jpeg",
+   "fetched": "2026-12-17"
+  },
   "/veranstaltungen/lenz_-_jahrmarkt_der_verlorenen": {
    "venue_name": "Theater an der Ruhr",
    "address_text": "Akazienallee 61, 45478 Mülheim an der Ruhr",
@@ -261,6 +270,15 @@
    "image_url": "https://img.culturebase.org/a/2/a/7/a/pic_1754371979_a2a7a93470f964b10a22710140df3c70_t0.png",
    "fetched": "2026-10-22"
   },
+  "/veranstaltungen/lesezeit_in_heissen": {
+   "venue_name": "Schul- und Stadtteilbibliothek Heißen",
+   "address_text": "Schulzentrum Kleiststr. 50, 45472 Mülheim an der Ruhr",
+   "postal": "45472",
+   "lat": null,
+   "lon": null,
+   "image_url": "https://img.culturebase.org/f/b/a/9/1/pic_1754051073_fba91d0dcab339357463d20223d39787_t0.png",
+   "fetched": "2026-12-17"
+  },
   "/veranstaltungen/lieblingsmenschen": {
    "venue_name": "Rio Filmtheater",
    "address_text": "Synagogenplatz 3, 45468 Mülheim an der Ruhr",
@@ -278,6 +296,15 @@
    "lon": null,
    "image_url": "",
    "fetched": "2026-11-05"
+  },
+  "/veranstaltungen/muelheimer_weihnachtstreff": {
+   "venue_name": "Mülheimer Innenstadt",
+   "address_text": "Schloßstraße, 45468 Mülheim an der Ruhr",
+   "postal": "45468",
+   "lat": null,
+   "lon": null,
+   "image_url": "https://img.culturebase.org/2/1/2/0/2/pic_1636617243_212027119ccb4280b595c2ff9bb511d9_t0.jpeg",
+   "fetched": "2026-12-17"
   },
   "/veranstaltungen/museum_lab_hrw_judith_blodig": {
    "venue_name": "Kunstmuseum Mülheim an der Ruhr",
