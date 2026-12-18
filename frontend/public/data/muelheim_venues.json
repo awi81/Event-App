@@ -261,6 +261,15 @@
    "image_url": "https://img.culturebase.org/0/3/2/9/f/pic_1754430801_0329f0b0f1e385714362a1f3a903c896_t0.jpeg",
    "fetched": "2026-10-21"
   },
+  "/veranstaltungen/lesestart_heissen": {
+   "venue_name": "Schul- und Stadtteilbibliothek Heißen",
+   "address_text": "Schulzentrum Kleiststr. 50, 45472 Mülheim an der Ruhr",
+   "postal": "45472",
+   "lat": null,
+   "lon": null,
+   "image_url": "https://img.culturebase.org/b/f/6/2/6/pic_1754371776_bf62619198747dbc540307342e6aefa6_t0.png",
+   "fetched": "2026-12-18"
+  },
   "/veranstaltungen/lesestart_speldorf": {
    "venue_name": "Schul- und Stadtteilbibliothek Speldorf",
    "address_text": "Frühlingstr. 35, 45478 Mülheim an der Ruhr",
@@ -278,6 +287,15 @@
    "lon": null,
    "image_url": "https://img.culturebase.org/f/b/a/9/1/pic_1754051073_fba91d0dcab339357463d20223d39787_t0.png",
    "fetched": "2026-12-17"
+  },
+  "/veranstaltungen/lesezeit_in_speldorf": {
+   "venue_name": "Schul- und Stadtteilbibliothek Speldorf",
+   "address_text": "Frühlingstr. 35, 45478 Mülheim an der Ruhr",
+   "postal": "45478",
+   "lat": null,
+   "lon": null,
+   "image_url": "https://img.culturebase.org/d/7/1/5/9/pic_1754051151_d71592c17181806edbcedd7d764d0835_t0.png",
+   "fetched": "2026-12-18"
   },
   "/veranstaltungen/lieblingsmenschen": {
    "venue_name": "Rio Filmtheater",
@@ -467,6 +485,15 @@
    "lon": null,
    "image_url": "https://img.culturebase.org/9/d/0/2/6/pic_1791532330_9d02616d55347f5ccd2d0610e0c67353_t0.jpeg",
    "fetched": "2026-10-30"
+  },
+  "/veranstaltungen/vorstellung_bei_profoto_loehstr._2_buwvur_-_waechter_der_zeit": {
+   "venue_name": "Galerie an der Ruhr / Ruhr Gallery",
+   "address_text": "Ruhrstraße 3, 45468 Mülheim an der Ruhr",
+   "postal": "45468",
+   "lat": null,
+   "lon": null,
+   "image_url": "https://img.culturebase.org/5/7/e/3/8/pic_1795908057_57e38aa89b60778809ba2d1572e1299d_t0.jpeg",
+   "fetched": "2026-12-18"
   },
   "/veranstaltungen/when_blue_comes_around_it_stays_around": {
    "venue_name": "Kunstmuseum Mülheim an der Ruhr",
