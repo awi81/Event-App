@@ -378,6 +378,15 @@
    "image_url": "https://img.culturebase.org/7/c/3/5/9/ec_7c359bb83328b692a095a1131e11baa0_t0.png",
    "fetched": "2026-10-23"
   },
+  "/veranstaltungen/puppentheaterkurs": {
+   "venue_name": "Theater an der Ruhr",
+   "address_text": "Akazienallee 61, 45478 Mülheim an der Ruhr",
+   "postal": "45478",
+   "lat": null,
+   "lon": null,
+   "image_url": "",
+   "fetched": "2026-12-20"
+  },
   "/veranstaltungen/queerer_buchclub": {
    "venue_name": "Buchhandlung Bücherträume",
    "address_text": "Prinzess-Luise-Str.9, 45479 Mülheim an der Ruhr",
