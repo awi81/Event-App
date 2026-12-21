@@ -63,6 +63,15 @@
    "image_url": "",
    "fetched": "2026-11-05"
   },
+  "/veranstaltungen/chaos": {
+   "venue_name": "Kunstmuseum Mülheim an der Ruhr",
+   "address_text": "Synagogenplatz 1, 45468 Mülheim an der Ruhr",
+   "postal": "45468",
+   "lat": null,
+   "lon": null,
+   "image_url": "https://img.culturebase.org/a/6/7/4/6/pic_1793706151_a67464a694f95bc5e33303f8843f078f_t0.jpeg",
+   "fetched": "2026-12-22"
+  },
   "/veranstaltungen/checker_tobi_3_-_die_heimliche_herrscherin_der_erde": {
    "venue_name": "Rio Filmtheater",
    "address_text": "Synagogenplatz 3, 45468 Mülheim an der Ruhr",
