@@ -135,6 +135,15 @@
    "image_url": "https://img.culturebase.org/e/1/7/f/3/pic_1790668377_e17f351116d9a36dbada0ae27dd9abda_t0.jpeg",
    "fetched": "2026-10-21"
   },
+  "/veranstaltungen/feministischer_buchclub": {
+   "venue_name": "Buchhandlung Bücherträume",
+   "address_text": "Prinzess-Luise-Str.9, 45479 Mülheim an der Ruhr",
+   "postal": "45479",
+   "lat": null,
+   "lon": null,
+   "image_url": "",
+   "fetched": "2026-12-30"
+  },
   "/veranstaltungen/film_ab_-_dein_herbst_vor_der_kamera": {
    "venue_name": "Theater an der Ruhr",
    "address_text": "Akazienallee 61, 45478 Mülheim an der Ruhr",
@@ -494,6 +503,15 @@
    "lon": null,
    "image_url": "https://img.culturebase.org/8/1/9/2/7/pic_1790766086_81927b4fb8c28a042528ec91d042f96d_t0.jpeg",
    "fetched": "2026-10-21"
+  },
+  "/veranstaltungen/unbestand": {
+   "venue_name": "Kunstmuseum Mülheim an der Ruhr",
+   "address_text": "Synagogenplatz 1, 45468 Mülheim an der Ruhr",
+   "postal": "45468",
+   "lat": null,
+   "lon": null,
+   "image_url": "https://img.culturebase.org/8/d/4/4/1/pic_1797003377_8d441007d3c97d3813dd5c9b76d27c49_t0.jpeg",
+   "fetched": "2026-12-30"
   },
   "/veranstaltungen/unsere_besten_-_ausstellung_der_kuenstlergruppe_kunstfeld": {
    "venue_name": "Versammlungsraum Begegnungsstätte Kloster Saarn",
