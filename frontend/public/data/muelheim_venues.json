@@ -333,6 +333,15 @@
    "image_url": "https://img.culturebase.org/0/e/4/d/d/pic_1794907134_0e4dd620f1316f5993bbceef6125fa7a_t0.jpeg",
    "fetched": "2026-12-17"
   },
+  "/veranstaltungen/mach_es_spektakulaer._nicht_irgendwann._heute": {
+   "venue_name": "MMKM Museum Moderne Kunst Mülheim",
+   "address_text": "Ruhrstr. 3, Ecke Delle - Ruhranlage, 45468 Mülheim an der Ruhr",
+   "postal": "45468",
+   "lat": null,
+   "lon": null,
+   "image_url": "https://img.culturebase.org/f/1/1/7/8/pic_1794069977_f1178406e36f7bc6a7051ca82459412e_t0.jpeg",
+   "fetched": "2026-12-31"
+  },
   "/veranstaltungen/machbarschaften_-_der_nachbarschaftstreff_im_ringlokschuppen_ruhr": {
    "venue_name": "Ringlokschuppen Ruhr",
    "address_text": "Am Schloß Broich 38, 45479 Mülheim an der Ruhr",
